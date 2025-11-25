@@ -212,6 +212,7 @@ This project is open source and available under the MIT License.
 - [SWRL: A Semantic Web Rule Language](https://www.w3.org/Submission/SWRL/)
 - [Mesa: Agent-based modeling in Python](https://mesa.readthedocs.io/)
 - [Neo4j Graph Database](https://neo4j.com/docs/)
+- [GoodReads 100k Books Dataset](https://www.kaggle.com/datasets/mdhamani/goodreads-books-100k) on Kaggle
 
 ---
 
